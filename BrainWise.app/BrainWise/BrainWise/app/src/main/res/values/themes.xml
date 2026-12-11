@@ -1,0 +1,51 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--
+      One splash style per BrainWise theme. On Android 13+ the app tells the system which one to use
+      for the next launch, so the splash matches the chosen theme. Older Android versions always
+      show the default (Cream &amp; Black) splash.
+      forceDarkAllowed=false and isLightTheme=false stop the phone's dark mode from re-colouring the app.
+    -->
+    <style name="Theme.BrainWise.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#F5EEDC</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo_cream</item>
+        <item name="windowSplashScreenAnimationDuration">600</item>
+        <item name="postSplashScreenTheme">@style/Theme.BrainWise</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="android:isLightTheme" tools:targetApi="q">false</item>
+    </style>
+    <style name="Theme.BrainWise.Starting.Pink" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#FFFFFF</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo_pink</item>
+        <item name="windowSplashScreenAnimationDuration">600</item>
+        <item name="postSplashScreenTheme">@style/Theme.BrainWise</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="android:isLightTheme" tools:targetApi="q">false</item>
+    </style>
+    <style name="Theme.BrainWise.Starting.Red" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#0D0D0D</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo_red</item>
+        <item name="windowSplashScreenAnimationDuration">600</item>
+        <item name="postSplashScreenTheme">@style/Theme.BrainWise</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="android:isLightTheme" tools:targetApi="q">false</item>
+    </style>
+    <style name="Theme.BrainWise.Starting.Beige" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#121212</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo_beige</item>
+        <item name="windowSplashScreenAnimationDuration">600</item>
+        <item name="postSplashScreenTheme">@style/Theme.BrainWise</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="android:isLightTheme" tools:targetApi="q">false</item>
+    </style>
+
+    <!--
+      No values-night override, and the base theme is declared "not light" (isLightTheme=false).
+      Android 16's expanded dark theme and OEM "dark mode for all apps" invert apps that declare a
+      light theme; BrainWise draws every colour itself from the theme the user picked, so it opts out.
+    -->
+    <style name="Theme.BrainWise" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window_bg</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+        <item name="android:isLightTheme" tools:targetApi="q">false</item>
+    </style>
+</resources>
