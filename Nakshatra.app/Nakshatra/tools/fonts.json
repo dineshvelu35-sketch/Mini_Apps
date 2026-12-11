@@ -1,0 +1,13 @@
+{
+  "_comment": "Bundled fonts. All are Noto Sans (SIL Open Font License 1.1) from the google/fonts GitHub repository. tools/fetch_fonts.py downloads them into app/src/main/res/font/<res>.ttf and their licences into app/src/main/assets/licenses/. Candidates are tried in order; if none works the script lists the directory through the GitHub contents API and picks the upright .ttf.",
+  "repo": "google/fonts",
+  "branch": "main",
+  "fonts": [
+    { "res": "noto_sans",            "dir": "ofl/notosans",            "candidates": ["NotoSans[wdth,wght].ttf"] },
+    { "res": "noto_sans_tamil",      "dir": "ofl/notosanstamil",       "candidates": ["NotoSansTamil[wdth,wght].ttf", "NotoSansTamil[wght].ttf"] },
+    { "res": "noto_sans_telugu",     "dir": "ofl/notosanstelugu",      "candidates": ["NotoSansTelugu[wdth,wght].ttf", "NotoSansTelugu[wght].ttf"] },
+    { "res": "noto_sans_devanagari", "dir": "ofl/notosansdevanagari",  "candidates": ["NotoSansDevanagari[wdth,wght].ttf", "NotoSansDevanagari[wght].ttf"] },
+    { "res": "noto_sans_malayalam",  "dir": "ofl/notosansmalayalam",   "candidates": ["NotoSansMalayalam[wdth,wght].ttf", "NotoSansMalayalam[wght].ttf"] },
+    { "res": "noto_sans_kannada",    "dir": "ofl/notosanskannada",     "candidates": ["NotoSansKannada[wdth,wght].ttf", "NotoSansKannada[wght].ttf"] }
+  ]
+}

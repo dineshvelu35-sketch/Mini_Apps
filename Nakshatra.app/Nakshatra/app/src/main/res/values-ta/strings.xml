@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tamil (default UI language). AI-drafted: needs native-speaker review (CONTENT-REVIEW.md). -->
+<resources>
+    <string name="app_name">நட்சத்திரா</string>
+
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_horoscope">ராசி பலன்</string>
+    <string name="nav_panchangam">பஞ்சாங்கம்</string>
+    <string name="nav_jathagam">ஜாதகம்</string>
+    <string name="nav_more">மேலும்</string>
+
+    <string name="home_today_label">இன்று</string>
+    <string name="home_coverage">கணக்கீடுகள் %1$d–%2$d ஆண்டுகளுக்கு இருக்கும்.</string>
+    <string name="home_offline_note">இணையம் இல்லாமல் முழுமையாக இயங்கும். உங்கள் தகவல்கள் இந்தக் கைப்பேசியை விட்டு வெளியே செல்லாது.</string>
+
+    <string name="disclaimer_title">கவனிக்கவும்</string>
+    <string name="disclaimer_body">இந்தச் செயலியில் உள்ள ஜோதிடப் பலன்கள் பாரம்பரிய நம்பிக்கையை அடிப்படையாகக் கொண்டவை. அவை அறிவியல் பூர்வமாக நிரூபிக்கப்படவில்லை; தொழில்முறை ஆலோசனைக்கு மாற்றாகாது.</string>
+
+    <string name="milestone_label">%1$s கட்டத்தில் வருகிறது</string>
+    <string name="coming_panchangam_body">தினசரி பஞ்சாங்கம்: திதி, நட்சத்திரம், யோகம், கரணம், சூரிய உதயம், அஸ்தமனம், ராகு காலம் மற்றும் பல — உங்கள் இருப்பிடத்திற்கு இந்தக் கைப்பேசியிலேயே கணக்கிடப்படும்.</string>
+    <string name="coming_horoscope_body">உங்கள் ஜென்ம ராசியிலிருந்து கிரகப் பெயர்ச்சி (கோசாரம்) அடிப்படையில் தினசரி, வாராந்திர, மாதாந்திர, வருடாந்திர பலன்கள்.</string>
+    <string name="coming_jathagam_body">உங்களுக்கும் உங்கள் குடும்பத்தினருக்கும் ராசி, நவாம்சக் கட்டங்கள், தசா புக்தி காலங்கள் மற்றும் அச்சிடக்கூடிய ஜாதகம்.</string>
+
+    <string name="settings_title">அமைப்புகள்</string>
+    <string name="settings_language">மொழி</string>
+    <string name="settings_theme">தோற்றம்</string>
+    <string name="theme_system">சாதன அமைப்பைப் பின்பற்று</string>
+    <string name="theme_light">ஒளி</string>
+    <string name="theme_dark">இருள்</string>
+
+    <string name="more_tools_title">மேலும் கருவிகள்</string>
+    <string name="more_tools_body">நாட்காட்டி, பண்டிகைகள், பரிகாரங்கள், வாஸ்து, கனவுப் பலன்கள், எண் கணிதம், விட்ஜெட்டுகள், நினைவூட்டல்கள் அடுத்த கட்டங்களில் (M5–M7) வரும்.</string>
+
+    <string name="about_title">செயலியைப் பற்றி</string>
+    <string name="about_version">பதிப்பு %1$s</string>
+    <string name="about_privacy">நட்சத்திராவுக்கு இணைய அனுமதி இல்லை. கணக்குகள், விளம்பரங்கள், பகுப்பாய்வு எதுவும் இல்லை. அனைத்தும் இந்தச் சாதனத்திலேயே கணக்கிடப்பட்டு சேமிக்கப்படுகின்றன.</string>
+    <string name="about_fonts">எழுத்துருக்கள்: Noto Sans குடும்பம், SIL Open Font License 1.1.</string>
+
+    <string name="language_dialog_title">மொழியைத் தேர்ந்தெடுக்கவும்</string>
+    <string name="action_close">மூடு</string>
+</resources>

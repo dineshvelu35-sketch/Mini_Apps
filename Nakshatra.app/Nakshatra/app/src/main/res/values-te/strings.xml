@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Telugu. AI-drafted: needs native-speaker review (CONTENT-REVIEW.md). -->
+<resources>
+    <string name="app_name">నక్షత్ర</string>
+
+    <string name="nav_home">హోమ్</string>
+    <string name="nav_horoscope">రాశి ఫలాలు</string>
+    <string name="nav_panchangam">పంచాంగం</string>
+    <string name="nav_jathagam">జాతకం</string>
+    <string name="nav_more">మరిన్ని</string>
+
+    <string name="home_today_label">ఈరోజు</string>
+    <string name="home_coverage">లెక్కలు %1$d–%2$d సంవత్సరాలకు వర్తిస్తాయి.</string>
+    <string name="home_offline_note">పూర్తిగా ఆఫ్‌లైన్‌లో పనిచేస్తుంది. మీ సమాచారం ఈ ఫోన్ దాటి వెళ్ళదు.</string>
+
+    <string name="disclaimer_title">దయచేసి గమనించండి</string>
+    <string name="disclaimer_body">ఈ యాప్‌లోని జ్యోతిష ఫలితాలు సంప్రదాయ విశ్వాసంపై ఆధారపడినవి. ఇవి శాస్త్రీయంగా నిరూపించబడలేదు, వృత్తిపరమైన సలహాకు ప్రత్యామ్నాయం కాదు.</string>
+
+    <string name="milestone_label">%1$sలో వస్తుంది</string>
+    <string name="coming_panchangam_body">రోజువారీ పంచాంగం: తిథి, నక్షత్రం, యోగం, కరణం, సూర్యోదయం, సూర్యాస్తమయం, రాహుకాలం మొదలైనవి — మీ ప్రాంతానికి ఈ ఫోన్‌లోనే లెక్కించబడతాయి.</string>
+    <string name="coming_horoscope_body">మీ జన్మ రాశి నుండి గ్రహ గోచారం ఆధారంగా రోజువారీ, వారపు, నెలవారీ, వార్షిక ఫలాలు.</string>
+    <string name="coming_jathagam_body">మీకు, మీ కుటుంబానికి రాశి, నవాంశ చక్రాలు, దశా కాలాలు, ముద్రించగల జాతకం.</string>
+
+    <string name="settings_title">సెట్టింగ్‌లు</string>
+    <string name="settings_language">భాష</string>
+    <string name="settings_theme">థీమ్</string>
+    <string name="theme_system">పరికర సెట్టింగ్ ప్రకారం</string>
+    <string name="theme_light">లైట్</string>
+    <string name="theme_dark">డార్క్</string>
+
+    <string name="more_tools_title">మరిన్ని సాధనాలు</string>
+    <string name="more_tools_body">క్యాలెండర్, పండుగలు, పరిహారాలు, వాస్తు, స్వప్న ఫలాలు, సంఖ్యాశాస్త్రం, విడ్జెట్‌లు, రిమైండర్‌లు తదుపరి దశల్లో (M5–M7) వస్తాయి.</string>
+
+    <string name="about_title">యాప్ గురించి</string>
+    <string name="about_version">వెర్షన్ %1$s</string>
+    <string name="about_privacy">నక్షత్రకు ఇంటర్నెట్ అనుమతి లేదు. ఖాతాలు, ప్రకటనలు, విశ్లేషణలు ఏవీ లేవు. అన్నీ ఈ పరికరంలోనే లెక్కించబడి, భద్రపరచబడతాయి.</string>
+    <string name="about_fonts">ఫాంట్‌లు: Noto Sans కుటుంబం, SIL Open Font License 1.1.</string>
+
+    <string name="language_dialog_title">భాషను ఎంచుకోండి</string>
+    <string name="action_close">మూసివేయి</string>
+</resources>

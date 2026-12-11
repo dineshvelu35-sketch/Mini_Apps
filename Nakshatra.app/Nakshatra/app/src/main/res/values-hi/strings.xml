@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hindi. AI-drafted: needs native-speaker review (CONTENT-REVIEW.md). -->
+<resources>
+    <string name="app_name">नक्षत्र</string>
+
+    <string name="nav_home">होम</string>
+    <string name="nav_horoscope">राशिफल</string>
+    <string name="nav_panchangam">पंचांग</string>
+    <string name="nav_jathagam">कुंडली</string>
+    <string name="nav_more">और</string>
+
+    <string name="home_today_label">आज</string>
+    <string name="home_coverage">गणनाएँ %1$d–%2$d तक के वर्षों के लिए होंगी।</string>
+    <string name="home_offline_note">पूरी तरह ऑफ़लाइन चलता है। आपका डेटा कभी इस फ़ोन से बाहर नहीं जाता।</string>
+
+    <string name="disclaimer_title">कृपया ध्यान दें</string>
+    <string name="disclaimer_body">इस ऐप में दिए गए ज्योतिषीय फल पारंपरिक मान्यता पर आधारित हैं। ये वैज्ञानिक रूप से प्रमाणित नहीं हैं और पेशेवर सलाह का विकल्प नहीं हैं।</string>
+
+    <string name="milestone_label">%1$s में आ रहा है</string>
+    <string name="coming_panchangam_body">दैनिक पंचांग: तिथि, नक्षत्र, योग, करण, सूर्योदय और सूर्यास्त, राहु काल और बहुत कुछ — आपके स्थान के लिए इसी फ़ोन पर गणना।</string>
+    <string name="coming_horoscope_body">आपकी जन्म राशि से ग्रहों के गोचर के आधार पर दैनिक, साप्ताहिक, मासिक और वार्षिक राशिफल।</string>
+    <string name="coming_jathagam_body">आपके और आपके परिवार के लिए राशि और नवांश चार्ट, दशा काल और प्रिंट करने योग्य कुंडली।</string>
+
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_theme">थीम</string>
+    <string name="theme_system">डिवाइस सेटिंग के अनुसार</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+
+    <string name="more_tools_title">और टूल</string>
+    <string name="more_tools_body">कैलेंडर, त्योहार, उपाय, वास्तु, स्वप्न फल, अंक ज्योतिष, विजेट और रिमाइंडर अगले चरणों (M5–M7) में आएँगे।</string>
+
+    <string name="about_title">ऐप के बारे में</string>
+    <string name="about_version">संस्करण %1$s</string>
+    <string name="about_privacy">नक्षत्र को इंटरनेट की अनुमति नहीं है। कोई खाता, विज्ञापन या एनालिटिक्स नहीं। सब कुछ इसी डिवाइस पर गणना और संग्रहीत होता है।</string>
+    <string name="about_fonts">फ़ॉन्ट: Noto Sans परिवार, SIL Open Font License 1.1.</string>
+
+    <string name="language_dialog_title">भाषा चुनें</string>
+    <string name="action_close">बंद करें</string>
+</resources>

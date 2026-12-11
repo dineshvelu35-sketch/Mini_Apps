@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_maroon">#FF7A1F2E</color>
+    <color name="brand_purple">#FF5E3A87</color>
+    <color name="brand_gold">#FFE9C349</color>
+    <color name="brand_cream">#FFFFF8EC</color>
+    <color name="window_background">#FFFFF8EC</color>
+    <color name="ic_launcher_background">#FF7A1F2E</color>
+</resources>

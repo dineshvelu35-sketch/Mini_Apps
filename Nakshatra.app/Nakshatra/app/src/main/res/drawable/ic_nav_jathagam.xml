@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Original icon: South Indian birth-chart grid (12 outer boxes, empty centre). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.6"
+        android:pathData="M3,3 L21,3 L21,21 L3,21 Z M3,7.5 L21,7.5 M3,16.5 L21,16.5 M7.5,3 L7.5,21 M16.5,3 L16.5,21 M3,12 L7.5,12 M16.5,12 L21,12 M12,3 L12,7.5 M12,16.5 L12,21" />
+</vector>

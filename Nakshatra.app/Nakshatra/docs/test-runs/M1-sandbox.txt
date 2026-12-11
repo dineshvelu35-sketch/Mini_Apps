@@ -1,0 +1,97 @@
+M1 sandbox verification run — 2026-12-11 10:55 UTC
+Environment: OpenJDK 21.0.13, Kotlin 2.0.21 compiler (from Gradle 8.14.3 lib), JUnit 4.13.2, Python 3.13, SQLite 3.53
+
+$ python3 tools/sandbox/run_jvm_tests.py
+Compiling 6 main files:
+  engine/src/main/kotlin/com/rasijyothi/engine/CoverageYears.kt
+  app/src/main/kotlin/com/rasijyothi/app/data/db/MigrationSql.kt
+  app/src/main/kotlin/com/rasijyothi/app/domain/settings/AppLanguage.kt
+  app/src/main/kotlin/com/rasijyothi/app/domain/settings/AppSettings.kt
+  app/src/main/kotlin/com/rasijyothi/app/domain/settings/ThemeMode.kt
+  app/src/main/kotlin/com/rasijyothi/app/ui/navigation/TopLevelRoute.kt
+Compiling 4 test files:
+  engine/src/test/kotlin/com/rasijyothi/engine/CoverageYearsTest.kt
+  app/src/test/kotlin/com/rasijyothi/app/data/db/MigrationSqlTest.kt
+  app/src/test/kotlin/com/rasijyothi/app/domain/settings/SettingsModelTest.kt
+  app/src/test/kotlin/com/rasijyothi/app/ui/navigation/TopLevelRouteTest.kt
+JUnit version 4.13.2
+.............
+Time: 0.04
+
+OK (13 tests)
+
+Report written to sandbox-out/TEST-REPORT-sandbox.txt
+[exit 0]
+
+$ python3 tools/check_structure.py --allow-missing-fonts
+note  36 Kotlin files, 46 top-level declarations
+note  font noto_sans.ttf not present yet (fetched by tools/fetch_fonts.py)
+note  font noto_sans_tamil.ttf not present yet (fetched by tools/fetch_fonts.py)
+note  font noto_sans_telugu.ttf not present yet (fetched by tools/fetch_fonts.py)
+note  font noto_sans_devanagari.ttf not present yet (fetched by tools/fetch_fonts.py)
+note  font noto_sans_malayalam.ttf not present yet (fetched by tools/fetch_fonts.py)
+note  font noto_sans_kannada.ttf not present yet (fetched by tools/fetch_fonts.py)
+note  resources: string=29, drawable=7, mipmap=2, color=6, xml=1, style=1, font=6
+note  manifest permissions: ['android.permission.POST_NOTIFICATIONS', 'android.permission.RECEIVE_BOOT_COMPLETED']
+note  Room database version 2; historical schemas 1..1 present
+OK: structure, imports, resources, manifest and Gradle aliases are consistent
+[exit 0]
+
+$ python3 tools/validate_translations.py
+Keys in English: 29; languages checked: en + ta, te, hi, ml, kn
+OK: all 29 keys present and well-formed in 6 languages (0 warning(s))
+[exit 0]
+
+$ python3 tools/check_migration_sql.py
+Running 4 migration statements from MigrationSql.kt
+  ALTER TABLE `profiles` ADD COLUMN `relation` TEXT
+  ALTER TABLE `profiles` ADD COLUMN `is_primary` INTEGER NOT NULL DEFAULT 0
+  UPDATE `profiles` SET `is_primary` = 1 WHERE `id` = (SELECT MIN(`id`) FROM `profiles`)
+  CREATE INDEX IF NOT EXISTS `index_profiles_is_primary` ON `profiles` (`is_primary`)
+Rows after migration: [('Meena', '06:15:00', None, 1), ('Arun', None, None, 0)]
+Columns checked: 11; indices checked: 1
+OK: v1 -> v2 migration produces exactly the v2 entity schema and keeps the data
+[exit 0]
+
+$ python3 tools/check_contrast.py
+LightColors:
+  ok              onPrimary on primary                  10.18:1
+  ok     onPrimaryContainer on primaryContainer         13.38:1
+  ok            onSecondary on secondary                 8.64:1
+  ok   onSecondaryContainer on secondaryContainer       13.64:1
+  ok             onTertiary on tertiary                  6.25:1
+  ok    onTertiaryContainer on tertiaryContainer        13.23:1
+  ok           onBackground on background               16.22:1
+  ok              onSurface on surface                  16.22:1
+  ok       onSurfaceVariant on surfaceVariant            7.41:1
+  ok              onSurface on surfaceContainerLow      15.46:1
+  ok              onSurface on surfaceContainerHighest  13.14:1
+  ok                primary on surface                   9.64:1
+  ok               tertiary on surface                   5.92:1
+  ok                primary on surfaceContainerLow       9.19:1
+  ok               tertiary on surfaceContainerLow       5.65:1
+  ok       onSurfaceVariant on surface                   8.89:1
+DarkColors:
+  ok              onPrimary on primary                   7.77:1
+  ok     onPrimaryContainer on primaryContainer          7.90:1
+  ok            onSecondary on secondary                 8.00:1
+  ok   onSecondaryContainer on secondaryContainer        6.71:1
+  ok             onTertiary on tertiary                  7.71:1
+  ok    onTertiaryContainer on tertiaryContainer         7.26:1
+  ok           onBackground on background               14.27:1
+  ok              onSurface on surface                  14.27:1
+  ok       onSurfaceVariant on surfaceVariant            5.51:1
+  ok              onSurface on surfaceContainerLow      13.22:1
+  ok              onSurface on surfaceContainerHighest   9.48:1
+  ok                primary on surface                  10.81:1
+  ok               tertiary on surface                  10.87:1
+  ok                primary on surfaceContainerLow      10.01:1
+  ok               tertiary on surfaceContainerLow      10.07:1
+  ok       onSurfaceVariant on surface                  10.84:1
+OK: all pairs at least 4.5:1
+[exit 0]
+
+$ python3 tools/check_workflow.py
+Jobs: ['checks', 'build']; build steps: 19
+OK: workflow is valid YAML, pinned, secret-free, shell-clean and follows the Part 4 order
+[exit 0]

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kannada. AI-drafted: needs native-speaker review (CONTENT-REVIEW.md). -->
+<resources>
+    <string name="app_name">ನಕ್ಷತ್ರ</string>
+
+    <string name="nav_home">ಮುಖಪುಟ</string>
+    <string name="nav_horoscope">ರಾಶಿ ಭವಿಷ್ಯ</string>
+    <string name="nav_panchangam">ಪಂಚಾಂಗ</string>
+    <string name="nav_jathagam">ಜಾತಕ</string>
+    <string name="nav_more">ಇನ್ನಷ್ಟು</string>
+
+    <string name="home_today_label">ಇಂದು</string>
+    <string name="home_coverage">ಲೆಕ್ಕಾಚಾರಗಳು %1$d–%2$d ವರ್ಷಗಳನ್ನು ಒಳಗೊಳ್ಳುತ್ತವೆ.</string>
+    <string name="home_offline_note">ಸಂಪೂರ್ಣವಾಗಿ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ. ನಿಮ್ಮ ಮಾಹಿತಿ ಈ ಫೋನ್‌ನಿಂದ ಹೊರಹೋಗುವುದಿಲ್ಲ.</string>
+
+    <string name="disclaimer_title">ದಯವಿಟ್ಟು ಗಮನಿಸಿ</string>
+    <string name="disclaimer_body">ಈ ಆ್ಯಪ್‌ನಲ್ಲಿರುವ ಜ್ಯೋತಿಷ್ಯ ಫಲಗಳು ಸಾಂಪ್ರದಾಯಿಕ ನಂಬಿಕೆಯನ್ನು ಆಧರಿಸಿವೆ. ಇವು ವೈಜ್ಞಾನಿಕವಾಗಿ ಸಾಬೀತಾಗಿಲ್ಲ ಮತ್ತು ವೃತ್ತಿಪರ ಸಲಹೆಗೆ ಪರ್ಯಾಯವಲ್ಲ.</string>
+
+    <string name="milestone_label">%1$s ನಲ್ಲಿ ಬರಲಿದೆ</string>
+    <string name="coming_panchangam_body">ದೈನಂದಿನ ಪಂಚಾಂಗ: ತಿಥಿ, ನಕ್ಷತ್ರ, ಯೋಗ, ಕರಣ, ಸೂರ್ಯೋದಯ, ಸೂರ್ಯಾಸ್ತ, ರಾಹುಕಾಲ ಮತ್ತು ಇನ್ನಷ್ಟು — ನಿಮ್ಮ ಸ್ಥಳಕ್ಕಾಗಿ ಈ ಫೋನ್‌ನಲ್ಲೇ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ.</string>
+    <string name="coming_horoscope_body">ನಿಮ್ಮ ಜನ್ಮ ರಾಶಿಯಿಂದ ಗ್ರಹ ಗೋಚಾರದ ಆಧಾರದ ಮೇಲೆ ದೈನಂದಿನ, ವಾರದ, ಮಾಸಿಕ ಮತ್ತು ವಾರ್ಷಿಕ ಭವಿಷ್ಯ.</string>
+    <string name="coming_jathagam_body">ನಿಮಗೂ ನಿಮ್ಮ ಕುಟುಂಬಕ್ಕೂ ರಾಶಿ ಮತ್ತು ನವಾಂಶ ಕುಂಡಲಿ, ದಶಾ ಅವಧಿಗಳು ಮತ್ತು ಮುದ್ರಿಸಬಹುದಾದ ಜಾತಕ.</string>
+
+    <string name="settings_title">ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="settings_language">ಭಾಷೆ</string>
+    <string name="settings_theme">ಥೀಮ್</string>
+    <string name="theme_system">ಸಾಧನದ ಸೆಟ್ಟಿಂಗ್ ಪ್ರಕಾರ</string>
+    <string name="theme_light">ಲೈಟ್</string>
+    <string name="theme_dark">ಡಾರ್ಕ್</string>
+
+    <string name="more_tools_title">ಇನ್ನಷ್ಟು ಸಾಧನಗಳು</string>
+    <string name="more_tools_body">ಕ್ಯಾಲೆಂಡರ್, ಹಬ್ಬಗಳು, ಪರಿಹಾರಗಳು, ವಾಸ್ತು, ಕನಸಿನ ಫಲಗಳು, ಸಂಖ್ಯಾಶಾಸ್ತ್ರ, ವಿಜೆಟ್‌ಗಳು ಮತ್ತು ಜ್ಞಾಪನೆಗಳು ಮುಂದಿನ ಹಂತಗಳಲ್ಲಿ (M5–M7) ಬರಲಿವೆ.</string>
+
+    <string name="about_title">ಆ್ಯಪ್ ಬಗ್ಗೆ</string>
+    <string name="about_version">ಆವೃತ್ತಿ %1$s</string>
+    <string name="about_privacy">ನಕ್ಷತ್ರಕ್ಕೆ ಇಂಟರ್ನೆಟ್ ಅನುಮತಿ ಇಲ್ಲ. ಖಾತೆಗಳು, ಜಾಹೀರಾತುಗಳು ಅಥವಾ ವಿಶ್ಲೇಷಣೆ ಇಲ್ಲ. ಎಲ್ಲವನ್ನೂ ಈ ಸಾಧನದಲ್ಲೇ ಲೆಕ್ಕಹಾಕಿ ಸಂಗ್ರಹಿಸಲಾಗುತ್ತದೆ.</string>
+    <string name="about_fonts">ಫಾಂಟ್‌ಗಳು: Noto Sans ಕುಟುಂಬ, SIL Open Font License 1.1.</string>
+
+    <string name="language_dialog_title">ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="action_close">ಮುಚ್ಚಿ</string>
+</resources>

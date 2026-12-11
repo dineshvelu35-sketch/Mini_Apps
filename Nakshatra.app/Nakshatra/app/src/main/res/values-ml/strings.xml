@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Malayalam. AI-drafted: needs native-speaker review (CONTENT-REVIEW.md). -->
+<resources>
+    <string name="app_name">നക്ഷത്ര</string>
+
+    <string name="nav_home">ഹോം</string>
+    <string name="nav_horoscope">രാശിഫലം</string>
+    <string name="nav_panchangam">പഞ്ചാംഗം</string>
+    <string name="nav_jathagam">ജാതകം</string>
+    <string name="nav_more">കൂടുതൽ</string>
+
+    <string name="home_today_label">ഇന്ന്</string>
+    <string name="home_coverage">കണക്കുകൂട്ടലുകൾ %1$d–%2$d വർഷങ്ങൾ ഉൾക്കൊള്ളും.</string>
+    <string name="home_offline_note">പൂർണ്ണമായും ഓഫ്‌ലൈനായി പ്രവർത്തിക്കുന്നു. നിങ്ങളുടെ വിവരങ്ങൾ ഈ ഫോൺ വിട്ടുപോകില്ല.</string>
+
+    <string name="disclaimer_title">ശ്രദ്ധിക്കുക</string>
+    <string name="disclaimer_body">ഈ ആപ്പിലെ ജ്യോതിഷ ഫലങ്ങൾ പരമ്പരാഗത വിശ്വാസത്തെ അടിസ്ഥാനമാക്കിയുള്ളതാണ്. ഇവ ശാസ്ത്രീയമായി തെളിയിക്കപ്പെട്ടവയല്ല, പ്രൊഫഷണൽ ഉപദേശത്തിന് പകരവുമല്ല.</string>
+
+    <string name="milestone_label">%1$s-ൽ വരുന്നു</string>
+    <string name="coming_panchangam_body">ദിവസേനയുള്ള പഞ്ചാംഗം: തിഥി, നക്ഷത്രം, യോഗം, കരണം, സൂര്യോദയം, സൂര്യാസ്തമയം, രാഹുകാലം തുടങ്ങിയവ — നിങ്ങളുടെ സ്ഥലത്തിനായി ഈ ഫോണിൽ തന്നെ കണക്കാക്കുന്നു.</string>
+    <string name="coming_horoscope_body">നിങ്ങളുടെ ജന്മരാശിയിൽ നിന്നുള്ള ഗ്രഹസഞ്ചാരം (ഗോചരം) അടിസ്ഥാനമാക്കി ദിവസ, ആഴ്ച, മാസ, വാർഷിക ഫലങ്ങൾ.</string>
+    <string name="coming_jathagam_body">നിങ്ങൾക്കും കുടുംബത്തിനും രാശി, നവാംശ ചക്രങ്ങൾ, ദശാകാലങ്ങൾ, അച്ചടിക്കാവുന്ന ജാതകം.</string>
+
+    <string name="settings_title">ക്രമീകരണങ്ങൾ</string>
+    <string name="settings_language">ഭാഷ</string>
+    <string name="settings_theme">തീം</string>
+    <string name="theme_system">ഉപകരണ ക്രമീകരണം അനുസരിച്ച്</string>
+    <string name="theme_light">ലൈറ്റ്</string>
+    <string name="theme_dark">ഡാർക്ക്</string>
+
+    <string name="more_tools_title">കൂടുതൽ ടൂളുകൾ</string>
+    <string name="more_tools_body">കലണ്ടർ, ഉത്സവങ്ങൾ, പരിഹാരങ്ങൾ, വാസ്തു, സ്വപ്നഫലങ്ങൾ, സംഖ്യാശാസ്ത്രം, വിഡ്ജറ്റുകൾ, ഓർമ്മപ്പെടുത്തലുകൾ അടുത്ത ഘട്ടങ്ങളിൽ (M5–M7) വരും.</string>
+
+    <string name="about_title">ആപ്പിനെക്കുറിച്ച്</string>
+    <string name="about_version">പതിപ്പ് %1$s</string>
+    <string name="about_privacy">നക്ഷത്രയ്ക്ക് ഇന്റർനെറ്റ് അനുമതിയില്ല. അക്കൗണ്ടുകളോ പരസ്യങ്ങളോ അനലിറ്റിക്സോ ഇല്ല. എല്ലാം ഈ ഉപകരണത്തിൽ തന്നെ കണക്കാക്കി സൂക്ഷിക്കുന്നു.</string>
+    <string name="about_fonts">ഫോണ്ടുകൾ: Noto Sans കുടുംബം, SIL Open Font License 1.1.</string>
+
+    <string name="language_dialog_title">ഭാഷ തിരഞ്ഞെടുക്കുക</string>
+    <string name="action_close">അടയ്ക്കുക</string>
+</resources>

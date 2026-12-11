@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window-level theme only; all in-app styling is Compose (ui/theme). DayNight lets
+         AppCompat's night-mode switch also drive the window background. -->
+    <style name="Theme.Nakshatra" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="colorPrimary">@color/brand_maroon</item>
+        <item name="colorAccent">@color/brand_gold</item>
+    </style>
+</resources>

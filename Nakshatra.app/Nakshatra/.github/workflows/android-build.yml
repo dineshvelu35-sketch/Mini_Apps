@@ -1,0 +1,140 @@
+# Nakshatra CI (spec: master prompt Part 4).
+# - job "checks": fast project checks that need no Android SDK (structure, translations,
+#   Room migration SQL, workflow lint). Runs in parallel; it never blocks the APK.
+# - job "build": unit tests, debug APK, APK inspection, permission gate, delivery + source zips.
+# No secrets, no signing keys, no paid services. Actions are pinned to major versions.
+
+name: Android build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: android-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Project checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Structure and resource consistency
+        run: python3 tools/check_structure.py --allow-missing-fonts
+
+      - name: Translation completeness (6 languages)
+        run: python3 tools/validate_translations.py
+
+      - name: Room migration SQL on real SQLite
+        run: python3 tools/check_migration_sql.py
+
+      - name: Colour contrast (WCAG AA)
+        run: python3 tools/check_contrast.py
+
+      - name: Lint workflow files (actionlint)
+        run: docker run --rm -v "$GITHUB_WORKSPACE:/repo" --workdir /repo rhysd/actionlint:1.7.7 -color
+
+  build:
+    name: Test and build debug APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          packages: ''
+
+      - name: Install SDK platform 36 and build-tools 36.0.0
+        run: sdkmanager --install "platform-tools" "platforms;android-36" "build-tools;36.0.0"
+
+      - name: Fetch bundled Noto fonts (SIL OFL 1.1)
+        run: python3 tools/fetch_fonts.py
+
+      - name: Set up Gradle (cache, wrapper validation)
+        uses: gradle/actions/setup-gradle@v6
+
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
+      - name: Gradle version
+        run: ./gradlew --version
+
+      - name: Unit tests (engine + app)
+        run: ./gradlew :engine:test :app:testDebugUnitTest --stacktrace
+
+      - name: Assemble debug APK
+        run: ./gradlew :app:assembleDebug --stacktrace
+
+      - name: Verify APK exists and is non-empty
+        run: |
+          apk="app/build/outputs/apk/debug/app-debug.apk"
+          if [ ! -s "$apk" ]; then
+            echo "::error::APK missing or empty: $apk"
+            exit 1
+          fi
+          ls -l "$apk"
+
+      - name: Inspect APK (aapt2 dump badging)
+        run: |
+          mkdir -p build
+          "$ANDROID_HOME/build-tools/36.0.0/aapt2" dump badging app/build/outputs/apk/debug/app-debug.apk | tee build/badging.txt
+
+      - name: Permission gate (fails on INTERNET or any non-allowlisted permission)
+        run: python3 tools/check_permissions.py build/badging.txt app/build/intermediates
+
+      - name: Prepare delivery folder
+        run: python3 tools/ci/make_delivery.py build/badging.txt
+
+      - name: Zip delivery
+        run: |
+          cd delivery
+          zip -r ../Astrology-App-Delivery.zip .
+
+      - name: Zip source (git-tracked files only)
+        run: git archive --format=zip --output=Astrology-App-Source.zip HEAD
+
+      - name: Upload APK delivery
+        uses: actions/upload-artifact@v6
+        with:
+          name: Astrology-App-APK
+          path: Astrology-App-Delivery.zip
+          if-no-files-found: error
+
+      - name: Upload source
+        uses: actions/upload-artifact@v6
+        with:
+          name: Astrology-App-Source
+          path: Astrology-App-Source.zip
+          if-no-files-found: error
+
+      - name: Upload test reports and generated Room schemas
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: Astrology-App-Test-Reports
+          path: |
+            engine/build/reports/tests/
+            engine/build/test-results/
+            app/build/reports/tests/
+            app/build/test-results/
+            app/schemas/
+            tools/fonts.lock.json
+          if-no-files-found: warn
